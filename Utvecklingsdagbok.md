@@ -1,6 +1,6 @@
 # 2019-02-07
 
-##Vad har jag gjort?
+## Vad har jag gjort?
 * Grejar med skisser och diagram
 
 ## Problem?
