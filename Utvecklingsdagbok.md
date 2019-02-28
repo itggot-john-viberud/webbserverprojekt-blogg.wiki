@@ -1,3 +1,17 @@
+# 2019-02-28
+
+## Vad har jag gjort?
+* Gjort så man får sina post utifrån vem man är inloggad som
+
+## Problem?
+* Loppa utifrån vilka hur många inlägg man har
+
+## Vad jag ska göra nästan gång?
+* Göra så att man kan skapa inlägg
+* Tid över, skapa edit funktion
+
+
+
 # 2019-02-21
 
 ## Vad har jag gjort?
