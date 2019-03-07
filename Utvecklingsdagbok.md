@@ -1,6 +1,23 @@
 # 2019-02-28
 
 ## Vad har jag gjort?
+* Gjort så man kan skapa inlägg
+* Delete inlägg
+* Nästan klar med edit inlägg
+
+## Problem?
+* Få edit att executa rätt
+* Blandade små problem som har löst med enkel fel sökning
+
+## Vad jag ska göra nästan gång?
+* Göra klart edit
+* Se till man inte kan ändra någon annans inlägg/fixa med säkerheten
+* Se andras inlägg
+
+
+# 2019-02-28
+
+## Vad har jag gjort?
 * Gjort så man får sina post utifrån vem man är inloggad som
 
 ## Problem?
