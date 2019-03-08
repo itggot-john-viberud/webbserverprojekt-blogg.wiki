@@ -1,6 +1,26 @@
 # 2019-02-28
 
 ## Vad har jag gjort?
+* Gjort klart edit
+* Så man kan se andras inlägg utan att vara inloggad
+* Fixat säkerheten så man kan nå allting om man inte är rätt person
+* Börjat på en om sida om bloggarna
+
+## Problem?
+* Få sök vägen rätt, så att det står vems blogg man är inne på i sök vägen. Även sedan använda det.
+* Kunna lägga in bilder.
+* Fixa så att det är bara skaparen av inlägget som kan ändra, så att man inte kan söka in på /edit/3 för att ändra inlägg nummer 3.
+
+## Vad jag ska göra nästan gång?
+* Göra klart om
+* Fråga om det är något mer som saknas på sidan
+* Annars leka med css
+
+
+
+# 2019-02-28
+
+## Vad har jag gjort?
 * Gjort så man kan skapa inlägg
 * Delete inlägg
 * Nästan klar med edit inlägg
