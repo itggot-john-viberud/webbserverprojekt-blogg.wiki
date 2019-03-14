@@ -1,4 +1,22 @@
-# 2019-02-28
+# 2019-03-14
+
+## Vad har jag gjort?
+* Fixat säkerhet som David vill
+* Så man kan lägga upp en bild på servern
+* Jag gjorde inte klart om då jag tyckte det inte gav mig något att göra en till sida exakt som blogg
+
+## Problem?
+* Lägga upp en bild på serven, då jag fick lära mig på egenhand och det fanns kod på internet men inte förklaring.
+
+
+## Vad jag ska göra nästan gång?
+* See till att updatera edit då det inte längre funkar med den nya bild funktionen
+
+
+
+
+
+# 2019-02-08
 
 ## Vad har jag gjort?
 * Gjort klart edit
@@ -18,7 +36,7 @@
 
 
 
-# 2019-02-28
+# 2019-02-07
 
 ## Vad har jag gjort?
 * Gjort så man kan skapa inlägg
